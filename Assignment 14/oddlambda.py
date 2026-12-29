@@ -1,0 +1,18 @@
+ChkOdd = lambda No : No % 2 != 0
+
+def main():
+    No = int(input("Enter a number: "))
+    Ans = ChkOdd(No)
+
+
+    if (ChkOdd(No)==True):
+        print("True")
+    else:
+
+        print("False")
+
+    return 
+
+
+if __name__== "__main__":
+    main()
